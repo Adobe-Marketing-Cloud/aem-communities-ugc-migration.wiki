@@ -453,3 +453,75 @@
 <p>File - social/filelibrary/components/hbs/document</p>
 <h4>Note:</h4>
 <p>When doing an import, nothing stops a folder from having an attachment, and nothing stops a file from having multiple attachments. But the file library component will only show attachments on "file" items, and only the first attachment will be available for download. The root level of a file library can contain either files or folders, and the replies object of a folder can contain either folders or files. The replies object of a file should never be set.</p>
+<h4>Example:</h4>
+<pre>
+{
+  "ugcExport:contentType": "fileLibrary",
+  "ugcExport:content": {
+    "folder1": {
+      "userIdentifier": "admin",
+      "jcr:title": "folder1",
+      "jcr:description": "First+folder",
+      "approved": "true",
+      "added": 1470168476943,
+      "sling:resourceType": "social%2Ffilelibrary%2Fcomponents%2Fhbs%2Ffolder",
+      "ugcExport:timestampFields": ["added"],
+      "ugcExport:replies": {
+        "folder2": {
+          "userIdentifier": "admin",
+          "jcr:title": "Folder+2",
+          "jcr:description": "Folder+2",
+          "approved": "true",
+          "added": 1470168497345,
+          "sling:resourceType": "social%2Ffilelibrary%2Fcomponents%2Fhbs%2Ffolder",
+          "ugcExport:timestampFields": ["added"],
+          "ugcExport:replies": {
+            "smile": {
+              "userIdentifier": "admin",
+              "jcr:title": "smiley.jpg",
+              "jcr:description": "smile+again",
+              "approved": "true",
+              "added": 1470168552142,
+              "sling:resourceType": "social%2Ffilelibrary%2Fcomponents%2Fhbs%2Fdocument",
+              "ugcExport:timestampFields": ["added"],
+              "ugcExport:attachments": [{
+                  "filename": "smiley.jpg",
+                  "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
+                }
+              ]
+            }
+          }
+        },
+        "hulk": {
+          "userIdentifier": "admin",
+          "jcr:title": "hulk.jpg",
+          "jcr:description": "hulk",
+          "approved": "true",
+          "added": 1470168525170,
+          "sling:resourceType": "social%2Ffilelibrary%2Fcomponents%2Fhbs%2Fdocument",
+          "ugcExport:timestampFields": ["added"],
+          "ugcExport:attachments": [{
+              "filename": "hulk.jpg",
+              "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...EIVUWiK1CELTT//Z"
+            }
+          ]
+        }
+      }
+    },
+    "smile": {
+      "userIdentifier": "admin",
+      "jcr:title": "smiley.jpg",
+      "jcr:description": "smile",
+      "approved": "true",
+      "added": 1470168462683,
+      "sling:resourceType": "social%2Ffilelibrary%2Fcomponents%2Fhbs%2Fdocument",
+      "ugcExport:timestampFields": ["added"],
+      "ugcExport:attachments": [{
+          "filename": "smiley.jpg",
+          "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
+        }
+      ]
+    }
+  }
+}
+</pre>
