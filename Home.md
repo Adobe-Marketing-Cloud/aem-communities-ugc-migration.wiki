@@ -203,6 +203,45 @@
     </tr>
   </tbody>
 </table>
+<h4>Example</h4>
+<pre>
+{
+  "ugcExport:contentType": "qnaForum",
+  "ugcExport:content": {
+    "question": {
+      "cq:tags": ["forum:topic/answered"],
+      "userIdentifier": "admin",
+      "jcr:title": "what+is+the+answer%3F",
+      "social:isReply": "false",
+      "jcr:description": "What%27s+the+answer%3F",
+      "approved": "true",
+      "added": 1470076876959,
+      "sling:resourceType": "social%2Fqna%2Fcomponents%2Fhbs%2Ftopic",
+      "ugcExport:timestampFields": ["added"],
+      "ugcExport:replies": {
+        "41": {
+          "userIdentifier": "aparker%40geometrixx.info",
+          "jcr:description": "41",
+          "approved": "true",
+          "added": 1470076894663,
+          "sling:resourceType": "social%2Fqna%2Fcomponents%2Fhbs%2Fpost",
+          "ugcExport:timestampFields": ["added"]
+        },
+        "42": {
+          "userIdentifier": "jdoe%40geometrixx.info",
+          "jcr:description": "42",
+          "approved": "true",
+          "chosenAnswer_b": "true",
+          "cq:tags": ["forum:topic/chosenanswer"],
+          "added": 1470076916286,
+          "sling:resourceType": "social%2Fqna%2Fcomponents%2Fhbs%2Fpost",
+          "ugcExport:timestampFields": ["added"]
+        }
+      }
+    }
+  }
+}
+</pre>
 <h3>Comments:</h3>
 <h4>Resource Types:</h4>
 <p>Comment - social/commons/components/hbs/comments/comment</p>
