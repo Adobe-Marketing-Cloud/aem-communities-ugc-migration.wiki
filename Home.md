@@ -101,7 +101,7 @@
     </tr>
     <tr>
       <td colspan="1">mtlanguage</td>
-      <td colspan="1">The language code of the post. 
+      <td colspan="1">The language code of the post. For example, English is "en".
 *&lt;-- Need a link to other language codes here*
       </td>
     </tr>
