@@ -392,10 +392,61 @@
       <td>
         <p>isScheduled</p>
       </td>
-      <td>To indicate a future publication, set this field "true" together with a future value for "publishDate". The post will become visible on that date.</td>
+      <td>To indicate a future publication, set this field "true", set "isDraft" as "true", and provide a future value for "publishDate". The post will become visible on that date. Drafts and future entries should not have comments.</td>
     </tr>
   </tbody>
 </table>
+<h4>Example:</h4>
+<pre>
+{
+  "ugcExport:contentType": "journal",
+  "ugcExport:content": {
+    "draft_entry": {
+      "userIdentifier": "admin",
+      "jcr:title": "draft+entry",
+      "jcr:description": "draft+1",
+      "isDraft": "true",
+      "approved": "true",
+      "added": 1470163686531,
+      "sling:resourceType": "social%2Fjournal%2Fcomponents%2Fhbs%2Fentry_topic",
+      "ugcExport:timestampFields": ["added"]
+    },
+    "future_entry": {
+      "userIdentifier": "admin",
+      "jcr:title": "future+entry",
+      "jcr:description": "future+entry",
+      "isScheduled": "true",
+      "isDraft": "true",
+      "approved": "true",
+      "publishDate": 1475693220000,
+      "added": 1470163673385,
+      "sling:resourceType": "social%2Fjournal%2Fcomponents%2Fhbs%2Fentry_topic",
+      "ugcExport:timestampFields": ["publishDate","added"]
+    },
+    "published_entry": {
+      "userIdentifier": "admin",
+      "jcr:title": "entry+1",
+      "jcr:description": "entry+1",
+      "approved": "true",
+      "added": 1470163644610,
+      "sling:resourceType": "social%2Fjournal%2Fcomponents%2Fhbs%2Fentry_topic",
+      "ugcExport:timestampFields": ["added"],
+      "ugcExport:replies": {
+        "reply1": {
+          "userIdentifier": "admin",
+          "jcr:title": "entry+1",
+          "social:isReply": "true",
+          "jcr:description": "comment",
+          "approved": "true",
+          "added": 1470163715395,
+          "sling:resourceType": "social%2Fjournal%2Fcomponents%2Fhbs%2Fcomment",
+          "ugcExport:timestampFields": ["added"]
+        }
+      }
+    }
+  }
+}
+</pre>
 <h3>File Library:</h3>
 <h4>Resource Types:</h4>
 <p>Folder - social/filelibrary/components/hbs/folder</p>
