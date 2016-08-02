@@ -1,7 +1,7 @@
 <h1>JSON formatting for imported files</h1>
 <p>The import tool expects to receive JSON files with particular formatting. They can be bundled together as .zip files or loaded individually as JSON. In order to take advantage of importing many different files simultaneously within a zip file, the file paths of files within the archive must match the relative jcr paths of the components being populated relative to a provided base path.</p>
 <p>To help understand, suppose you want to simultaneously populate 4 discussion forums that all sit within different directories. If the last common path between each of the forums were "/content/sites/mysite/en" then you would create an archive like:</p>
-
+*Insert directory image here*
 <p>Within each file, the entire contents are wrapped in a single JSON obect containing exactly 2 parameters - the type of resource being uploaded and the contents.</p>
 <p>The type is transmitted with the label: "ugcExport:contentType"</p>
 <p>The following values for the type are supported:</p>
@@ -101,7 +101,8 @@
     </tr>
     <tr>
       <td colspan="1">mtlanguage</td>
-      <td colspan="1">The language code of the post. Will default to "en" if not provided. <span style="color: rgb(255,0,0);">&lt;-- Need a link to other language codes here</span>
+      <td colspan="1">The language code of the post. 
+*&lt;-- Need a link to other language codes here*
       </td>
     </tr>
     <tr>
