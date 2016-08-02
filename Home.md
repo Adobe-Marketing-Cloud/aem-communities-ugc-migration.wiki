@@ -160,6 +160,33 @@
 <h4>Resource Types:</h4>
 <p>Topic - social/forum/components/hbs/topic</p>
 <p>Reply - social/forum/components/hbs/post</p>
+<h4>Example:</h4>
+<pre>
+{
+  "ugcExport:contentType": "forum",
+  "ugcExport:content": {
+    "hello": {
+      "added": 1458862740264,
+      "sling:resourceType": "social/commons/components/comments/comment",
+      "jcr:title": "hello+world",
+      "approved": "true",
+      "userIdentifier": "admin",
+      "jcr:description": "hello",
+      "ugcExport:timestampFields": ["added"],
+      "ugcExport:replies": {
+        "reply1": {
+          "added": 1458862774304,
+          "sling:resourceType": "social/commons/components/comments/comment",
+          "approved": "true",
+          "userIdentifier": "testuserhbsforumcgitmtinubko",
+          "jcr:description": "hello%26nbsp%3Btestuserhbsforumcgitmtinubko",
+          "ugcExport:timestampFields": ["added"]
+        }
+      }
+    }
+  }
+}
+</pre>
 <h3>QnA:</h3>
 <h4>Resource Types:</h4>
 <p>Question - social/qna/components/hbs/topic</p>
@@ -303,6 +330,51 @@
     </tr>
   </tbody>
 </table>
+<h4>Note:</h4>
+<p>The calendar events get sent in as a JSON array rather than an object</p>
+<h4>Example:</h4>
+<pre>
+{
+  "ugcExport:contentType": "calendar",
+  "ugcExport:content": [{
+      "userIdentifier": "admin",
+      "jcr:title": "hello+world",
+      "timeZone": "America%2FLos_Angeles",
+      "jcr:description": "this+is+an+event",
+      "calendar_event_start_dt": 1469820240000,
+      "approved": "true",
+      "address_s": "123+my+street",
+      "mtlanguage": "en",
+      "added": 1469733888464,
+      "isDate": "true",
+      "sling:resourceType": "social/commons/components/comments/comment",
+      "location_t": "my+house",
+      "calendar_event_end_dt": 1469820240000,
+      "ugcExport:timestampFields": ["calendar_event_start_dt","added","calendar_event_end_dt"],
+      "coverimage": {
+        "filename": "cover.jpg",
+        "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJRgABAQA...VUWiK1CELTT//Z"
+      },
+      "ugcExport:attachments": [{
+          "filename": "attachment.jpg",
+          "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJRgABAAEAYABgAAD...//2Q=="
+        }
+      ],
+      "ugcExport:replies": {
+        "comment": {
+          "userIdentifier": "admin",
+          "jcr:description": "here+is+my+comment+on+your+event",
+          "approved": "true",
+          "mtlanguage": "en",
+          "added": 1469733906652,
+          "sling:resourceType": "social%2Fcalendar%2Fcomponents%2Fhbs%2Fevent_comment",
+          "ugcExport:timestampFields": ["added"],
+        }
+      }
+    }
+  ]
+}
+</pre>
 <h3>Journal:</h3>
 <h4>Resource Types:</h4>
 <p>Blog Entry - social/journal/components/hbs/entry_topic</p>
