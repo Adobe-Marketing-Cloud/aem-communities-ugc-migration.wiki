@@ -353,11 +353,13 @@
       "ugcExport:timestampFields": ["calendar_event_start_dt","added","calendar_event_end_dt"],
       "coverimage": {
         "filename": "cover.jpg",
-        "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJRgABAQA...VUWiK1CELTT//Z"
+        "jcr:mimeType": "image/jpeg",
+        "jcr:data":"/9j/4AAQSkZJRgABAQA...VUWiK1CELTT//Z"
       },
       "ugcExport:attachments": [{
           "filename": "attachment.jpg",
-          "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJRgABAAEAYABgAAD...//2Q=="
+          "jcr:mimeType": "image/jpeg",
+          "jcr:data":"/9j/4AAQSkZJRgABAAEAYABgAAD...//2Q=="
         }
       ],
       "ugcExport:replies": {
@@ -486,7 +488,8 @@
               "ugcExport:timestampFields": ["added"],
               "ugcExport:attachments": [{
                   "filename": "smiley.jpg",
-                  "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
+                  "jcr:mimeType": "image/jpeg",
+                  "jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
                 }
               ]
             }
@@ -502,7 +505,8 @@
           "ugcExport:timestampFields": ["added"],
           "ugcExport:attachments": [{
               "filename": "hulk.jpg",
-              "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...EIVUWiK1CELTT//Z"
+              "jcr:mimeType": "image/jpeg",
+              "jcr:data":"/9j/4AAQSkZJR...EIVUWiK1CELTT//Z"
             }
           ]
         }
@@ -518,7 +522,8 @@
       "ugcExport:timestampFields": ["added"],
       "ugcExport:attachments": [{
           "filename": "smiley.jpg",
-          "jcr:mimeType": "image/jpeg","jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
+          "jcr:mimeType": "image/jpeg",
+          "jcr:data":"/9j/4AAQSkZJR...FWSOUs1QH//2Q=="
         }
       ]
     }
