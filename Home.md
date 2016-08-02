@@ -327,3 +327,5 @@
 <h4>Resource Types:</h4>
 <p>Folder - social/filelibrary/components/hbs/folder</p>
 <p>File - social/filelibrary/components/hbs/document</p>
+<h4>Note:</h4>
+<p>When doing an import, nothing stops a folder from having an attachment, and nothing stops a file from having multiple attachments. But the file library component will only show attachments on "file" items, and only the first attachment will be available for download. The root level of a file library can contain either files or folders, and the replies object of a folder can contain either folders or files. The replies object of a file should never be set.</p>
