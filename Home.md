@@ -90,6 +90,10 @@
       <td colspan="1">"true" for content that should be hidden as a result of user moderation</td>
     </tr>
     <tr>
+      <td colspan="1">isClosed</td>
+      <td colspan="1">"true" if the comments thread is closed</td>
+    </tr>
+    <tr>
       <td colspan="1">publishDate</td>
       <td colspan="1">If omitted, the "added" value will be used (either one provided explicitly or the import time). However, if you want to specify a future publication date, you can use this field to do so, and the content will not be viewable until that date.</td>
     </tr>
