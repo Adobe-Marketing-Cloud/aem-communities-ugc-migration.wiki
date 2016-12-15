@@ -534,3 +534,12 @@
   }
 }
 </pre>
+<h3>Social Graph</h3>
+<p>This is a different type of migration file altogether. Instead of defining ugc nodes, this import defines follow relationships between users. Each entry in the object for import represents a user id followed by an array of user id's which the first id is following.</p>
+<h4>Example:</h4>
+<pre>
+{
+"follower-id-1":["userid-1", "userid-2", "userid-3"],
+"follower-id-2":["userid-4", "userid-5", "userid-6"]
+}
+</pre>
